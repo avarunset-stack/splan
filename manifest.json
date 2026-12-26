@@ -1,12 +1,12 @@
 {
-  "name": "Quick Capture",
+  "name": "SCRUM",
   "short_name": "Capture",
-  "description": "Quick Capture",
+  "description": "SCRUM PLANNER",
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",
   "orientation": "portrait",
-  "background_color": "#4f46e5",
+  "background_color": "#13E1EC",
   "theme_color": "#4f46e5",
   "icons": [
     { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
